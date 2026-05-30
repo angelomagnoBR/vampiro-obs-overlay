@@ -1,0 +1,22 @@
+{
+  "id": "vampiro-obs-overlay",
+  "title": "Vampiro OBS Overlay",
+  "description": "Janela de overlay para OBS com dados de jogadores de Vampiro V5: nomes em loop, vitalidade, vontade e fome atualizados automaticamente pelas fichas.",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13"
+  },
+  "authors": [
+    {
+      "name": "Angelo Magno + ChatGPT"
+    }
+  ],
+  "esmodules": [
+    "scripts/obs-overlay.js"
+  ],
+  "styles": [
+    "styles/obs-overlay.css"
+  ],
+  "socket": true
+}

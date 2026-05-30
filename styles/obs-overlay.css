@@ -1,0 +1,180 @@
+.vampiro-obs-overlay-app {
+  background: transparent !important;
+}
+
+.vampiro-obs-overlay-app .window-content {
+  background: transparent !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+}
+
+.vampiro-obs-root {
+  width: 100%;
+  height: 100%;
+  min-height: 620px;
+  background: transparent;
+  font-family: "Courier New", Courier, monospace;
+  font-weight: 700;
+  color: #ffffff;
+  overflow: hidden;
+}
+
+.vampiro-obs-root .players {
+  width: 100%;
+  height: 100%;
+  min-height: 620px;
+  padding: 18px;
+  box-sizing: border-box;
+
+  display: grid;
+  grid-template-columns: repeat(var(--obs-cols), 1fr);
+  grid-auto-rows: 190px;
+  gap: 20px;
+  justify-content: center;
+  align-content: center;
+}
+
+.vampiro-obs-root .player-card {
+  position: relative;
+  background: #000000;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 14px;
+  box-shadow:
+    0 0 20px rgba(0,0,0,0.95),
+    inset 0 0 0 1px rgba(255,255,255,0.10);
+  overflow: hidden;
+}
+
+.vampiro-obs-root .player-inner {
+  position: relative;
+  padding: 12px;
+  height: calc(100% - 24px);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.vampiro-obs-root .player-main {
+  width: 100%;
+}
+
+.vampiro-obs-root .player-label {
+  width: 100%;
+  text-align: center;
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #d0d0d0;
+  text-transform: uppercase;
+}
+
+.vampiro-obs-root .player-name {
+  width: 100%;
+  min-height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+
+  font-family: "Courier New", Courier, monospace;
+  font-weight: 700;
+  font-size: 27px;
+  color: #ffffff;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 900ms ease, transform 900ms ease;
+
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.vampiro-obs-root .player-name.fade-out {
+  opacity: 0;
+  transform: translateY(8px);
+}
+
+.vampiro-obs-root .v5-track {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 4px;
+}
+
+.vampiro-obs-root .track-block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.vampiro-obs-root .track-title {
+  font-size: 10px;
+  color: #d0d0d0;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.vampiro-obs-root .squares,
+.vampiro-obs-root .circles {
+  display: flex;
+  gap: 3px;
+  justify-content: center;
+  align-items: center;
+}
+
+.vampiro-obs-root .square {
+  width: 12px;
+  height: 12px;
+  border: 2px solid #d8d8d8;
+  box-sizing: border-box;
+}
+
+.vampiro-obs-root .square.slash {
+  background:
+    linear-gradient(135deg, transparent 42%, #d8d8d8 43%, #d8d8d8 57%, transparent 58%);
+}
+
+.vampiro-obs-root .square.aggravated {
+  background:
+    linear-gradient(45deg, transparent 39%, #d8d8d8 40%, #d8d8d8 48%, transparent 49%),
+    linear-gradient(135deg, transparent 39%, #d8d8d8 40%, #d8d8d8 48%, transparent 49%);
+}
+
+.vampiro-obs-root .circle {
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  background: #666666;
+}
+
+.vampiro-obs-root .circle.red {
+  background: #e00000;
+  box-shadow: 0 0 7px rgba(224,0,0,0.85);
+}
+
+.vampiro-obs-root .player-extra {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 4px;
+
+  font-size: 12px;
+  color: #d0d0d0;
+  letter-spacing: 0.3px;
+  text-align: center;
+}
+
+.vampiro-obs-root .info-line {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.vampiro-obs-root .info-value {
+  color: #ffffff;
+}
